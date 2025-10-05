@@ -1,0 +1,31 @@
+.whatsapp-product-btn {
+  width: 100% !important;
+  background: #25d366 !important;
+  color: white !important;
+  border: none !important;
+  padding: 15px 20px !important;
+  font-size: 16px !important;
+  border-radius: 5px !important;
+  display: block !important;
+  text-align: center !important;
+  margin-top: 15px !important;
+  text-decoration: none !important;
+  transition: background 0.3s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+}
+
+.whatsapp-product-btn:hover {
+  background: #128c7e !important;
+  color: white !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(37, 211, 102, 0.3) !important;
+}
+
+.whatsapp-product-btn .dashicons {
+  font-size: 20px !important;
+  width: 20px !important;
+  height: 20px !important;
+}
